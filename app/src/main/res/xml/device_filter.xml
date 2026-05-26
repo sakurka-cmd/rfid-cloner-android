@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 7941W module USB device filters -->
+    <!-- CH340 USB-Serial bridge -->
+    <usb-device vendor-id="6790" product-id="29987" />
+    <!-- CH340 alternate -->
+    <usb-device vendor-id="6790" product-id="29986" />
+    <!-- Silicon Labs CP2102 -->
+    <usb-device vendor-id="4292" product-id="60000" />
+    <!-- CP2104 -->
+    <usb-device vendor-id="4292" product-id="60016" />
+    <!-- FTDI FT232 -->
+    <usb-device vendor-id="1027" product-id="24577" />
+    <!-- Generic CDC-ACM (match all class 2 devices) -->
+    <usb-device class="2" />
+    <!-- Vendor-specific (class 255) — some CH340 clones -->
+    <usb-device class="255" subclass="0" protocol="0" />
+    <!-- Match all — Android will filter by class -->
+    <usb-device vendor-id="-1" product-id="-1" />
+</resources>
